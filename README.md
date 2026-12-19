@@ -17,7 +17,14 @@
 | Cloud & DevOps | AWS, Azure DevOps, Docker, Kubernetes, Terraform, GitHub Actions |
 | ML | Python, scikit-learn, MLflow |
 
-## Featured projects
+## Live projects (try them)
+
+- **[Bash Event](https://github.com/sholabash/EventBooking)** · [live demo](https://bash-event.netlify.app): event ticketing on .NET 10 + Blazor. Tiered tickets and seat maps, no overselling under concurrent load (atomic SQL), 10-minute holds, QR tickets and door check-in, waitlist, refunds, Paystack-ready payments, live Lagos events.
+- **[DigitalWallet](https://github.com/sholabash/DigitalWallet)** · [live demo](https://digitalwallet-demo.netlify.app): multi-currency wallet on .NET 10 + Blazor. Double-entry ledger, transfers and FX exchange, payment requests, scheduled transfers, spending limits, and an admin back office with audit log.
+
+Both run on free hosting: the first visit after a quiet spell takes about a minute while the server wakes up.
+
+## More projects
 
 - [SmartTaskManager](https://github.com/sholabash/SmartTaskManager): task management REST API in .NET with clean architecture
 - [Serverless Todo App](https://github.com/sholabash/serverless-todo-main-project): AWS Lambda, API Gateway and DynamoDB
